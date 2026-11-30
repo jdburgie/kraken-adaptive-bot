@@ -12,3 +12,6 @@ trades.csv
 trades.json
 *-results*.txt
 *-results*.csv
+matrix-ranking-*.csv
+data_bull/
+*.code-workspace
